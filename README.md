@@ -1,1 +1,0 @@
-# whatnext-vision-motors-salesforce
